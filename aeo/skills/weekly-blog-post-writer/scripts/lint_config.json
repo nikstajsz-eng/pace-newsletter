@@ -1,0 +1,59 @@
+{
+  "_comment": "Fill every {placeholder} before first use. Any value still wrapped in braces, or left empty, switches its check off. Keys starting with _ are notes.",
+
+  "brand_name": "{Company}",
+  "cta_line": "{CTA line}",
+  "_cta_note": "The one fixed trial/CTA sentence every post ends its body on, word for word. The lint warns on any other wording on the line that carries the trial link.",
+  "trial_link_marker": "{trial link path}",
+  "_trial_note": "A substring that identifies the free-trial or signup URL (for example the path of the signup page). Every link containing it must also contain tracking_param.",
+  "tracking_param": "utm_content=",
+
+  "expert_byline_marker": "{BY EXPERT NAME}",
+  "_byline_note": "Text that appears in the header line of posts under the expert's byline (for example 'BY DR. FIRSTNAME LASTNAME'). Expert-byline posts carry About the author and the higher citation minimum; company-byline posts carry no About the author.",
+  "header_line_marker": "MIN READ",
+
+  "citation_min_company": 3,
+  "citation_min_expert": 5,
+  "excerpt_max_chars": 240,
+  "intro_max_words": 160,
+
+  "disclaimer_keywords": ["legal", "professional"],
+  "_disclaimer_note": "Words the Disclaimer paragraph must contain. Regulated industries usually add their own (for example 'clinical', 'financial', 'medical').",
+
+  "about_author_required_phrases": [],
+  "_bio_note": "Phrases the expert's About the author block must contain (for example the media outlets the expert insists on). Empty = off.",
+
+  "term_replacements": {},
+  "_terms_note": "Words the brand never uses, mapped to the word it uses instead, e.g. {\"customers\": \"members\"}. Checked above References only.",
+
+  "capitalized_terms": [],
+  "_caps_note": "Named methods, frameworks, or programs the reviewer wants capitalized every time, written in their correct capitalization. The lint warns on any all-lowercase occurrence above References.",
+
+  "signoff_patterns": ["\\bencrypt(?:s|ed|ion)?\\b", "\\bend-to-end\\b", "\\bat rest\\b", "\\bin transit\\b", "\\baudit logs?\\b", "\\baccess controls?\\b", "\\bstays? inside\\b", "\\bdo(?:es)? not leave\\b"],
+  "_signoff_note": "Technical or security mechanism claims that need the {product owner}'s explicit sign-off before they publish. Cut them before delivery unless signed off.",
+
+  "paid_only_patterns": [],
+  "paid_only_name": "{paid service name}",
+  "_paid_note": "Phrases describing help that exists only with a paid service (for example a dedicated specialist or onboarding team). A sentence matching one must name the paid service in the same sentence.",
+
+  "fixed_wording": [],
+  "_fixed_note": "List of {\"pattern\": regex, \"note\": text}: old product wording the reviewer has corrected; the lint warns so the corrected wording is used.",
+
+  "rule_setting_bodies": ["regulation", "statute", "agency guidance", "licensing board", "federal law", "state law", "code of ethics"],
+  "_bodies_note": "Words that count as naming the body that sets a rule. Add the specific regulators of your industry.",
+
+  "authority_names": [],
+  "_authority_note": "Named regulators or associations whose guidance must never be turned into a direct instruction to the reader. The lint warns on '<name> requires/you must' phrasing.",
+
+  "num_exempt_terms": [],
+  "_numexempt_note": "Named instruments, forms, or codes that contain digits but are not figures (for example a questionnaire name ending in a number).",
+
+  "trusted_source_markers": [],
+  "_trusted_note": "Domains or names that count as a visible source marker next to a figure (your own site, a named review). A full link or an (Author, year) citation always counts.",
+
+  "study_link_pattern": "doi\\.org|pubmed|/pmc/|europepmc",
+  "weak_domains": [],
+  "_weak_note": "Domains that never carry a fact (listicles, aggregators, forums, AI answers). The lint errors on a link to any of them.",
+
+  "ngram_allow": []
+}
